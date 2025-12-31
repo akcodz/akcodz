@@ -64,12 +64,12 @@ A full-stack platform enabling secure listing, validation, and transfer of socia
 ### 🔹 MediMeet — Real-Time Telemedicine Platform  
 Connects patients with verified doctors for appointments and video consultations, optimized for performance, privacy, and role-based workflows.  
 **Tech:** Next.js 14, Tailwind CSS, Clerk, Prisma, PostgreSQL, Vonage API, Zod, shadcn/ui  
-🎥 Walkthrough: https://lnkd.in/gEjGF3-Z
+🌐 Live: https://medimeet-seven.vercel.app/
 
 ### 🔹 OmniX — AI-Powered Creative & Productivity Suite  
 Offers AI image generation, background removal, object erasing, resume analysis, SEO content generation, and a social feed/dashboard.  
 **Tech:** React (Vite), Tailwind CSS, Node.js, Express.js, PostgreSQL (Neon), Cloudinary, Clipdrop API, OpenAI API, Clerk  
-🌐 Live: https://lnkd.in/gZfHJcUh
+🌐 Live: https://omnix-theta.vercel.app/
 
 ### 🔹 Rentra — Full-Stack Car Rental Platform  
 Scalable rental solution with live availability checks, role-based dashboards, and Stripe-powered payments for small and mid-sized agencies.  
